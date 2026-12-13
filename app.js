@@ -179,7 +179,7 @@ const FILES = {
     <div class="resume-subrole-dates">Sep 2026 - Present</div>
     <ul>
       <li>Designed AI governance controls, including a Deny by Default permission model and approval workflows for skills + agents.</li>
-      <li>Defined data prioritization plan for agentic renewal justification automation, outlining priorities and next steps for rollout.</li>
+      <li>Restored AWS log feeds after 8 months of data loss by tracing and fixing a KMS key policy and rebuilding delivery via CLI.</li>
       <li>Audited 30k+ hours of AI usage across 16 teams; analyzed adoption and data gaps, and fixed reporting accuracy via RLS.</li>
     </ul>
   </div>
@@ -309,9 +309,9 @@ const FILES = {
     content: `
 <h1>Projects</h1>
 
-<h2>Personal Productivity System</h2>
+<h2>Personal AI Productivity System</h2>
 <p class="resume-company">
-  <strong>Personal Productivity System</strong>
+  <strong>Personal AI Productivity System</strong>
   <span class="resume-role">— Custom Obsidian Dashboard (April 2026)</span>
 </p>
 <ul>
